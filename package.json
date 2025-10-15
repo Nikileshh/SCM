@@ -1,0 +1,23 @@
+{
+  "name": "project-gateway",
+  "version": "1.0.0",
+  "description": "Demo event-driven supplier onboarding pipeline (Kafka + MongoDB)",
+  "main": "services/app-service.js",
+  "scripts": {
+    "start:app": "node services/app-service.js",
+    "start:vetting": "node services/vetting-service.js",
+    "start:audit": "node services/audit-service.js",
+    "start:activation": "node services/activation-service.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "kafkajs": "^2.2.4",
+    "mongoose": "^7.8.7",
+    "uuid": "^9.0.1"
+  },
+  "keywords": []
+}
